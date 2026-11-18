@@ -1,38 +1,42 @@
-{{ p_introduction_what }}
+{{ instruction_p_what }}
 
-### {{ h3_quick_start }}
+### {{ instruction_h3_start }}
 
-{{ p_quick_start_basic }}:
+{{ placeholder_instruction_start_steps }}
 
-```javascript
+### {{ instruction_h3_script }}
+
+{{ instruction_p_script }}
+
+```js
 console.log(pinyin4j.of("汉语拼音"));                             // "hanyupinyin"
 console.log(pinyin4j.of("汉语拼音", " "));                        // "han yu pin yin"
 console.log(pinyin4j.of("汉语拼音", { tone: "MARK", sep: " " })); // "hàn yǔ pīn yīn"
-console.log(JSON.stringify(pinyin4j.readings("重A𠀀")));             // [["zhong4","chong2"],["A"],["𠀀"]]
 console.log(pinyin4j.as("han4 yu3 pin1 yin1"));                   // "hàn yǔ pīn yīn"
 ```
 
-### {{ h3_options }}
+{{ instruction_p_script_readings }}
 
-{{ p_options_intro }}:
-
-```text
-caseType (case): LOWERCASE, UPPERCASE
-toneType (tone): WITHOUT_TONE, WITH_TONE_NUMBER, WITH_TONE_MARK
-vCharType (v): WITH_V, WITH_U_AND_COLON, WITH_U_UNICODE
-separator (sep): any string
+```js
+console.log(JSON.stringify(pinyin4j.readings("重A")));                          // [["zhong4","chong2"],["A"]]
+console.log(JSON.stringify(pinyin4j.readings("间", { system: "WADE_GILES" }))); // [["chien1","chien4"]]
 ```
 
-{{ p_instruction_options }}
+{{ instruction_p_script_java }}
 
-### {{ h3_self_check }}
-
-{{ p_self_check_intro }}:
-
-```javascript
-console.log(pinyin4j.of("拼音"));
+```js
+let PinyinHelper = net.sourceforge.pinyin4j.PinyinHelper;
+console.log(PinyinHelper.toHanyuPinyinStringArray("汉".charCodeAt(0))[0]); // han4
 ```
 
-{{ p_self_check_result }}
+{{ placeholder_instruction_script_notes }}
 
-{{ p_instruction_docs }}
+### {{ instruction_h3_requirements }}
+
+{{ placeholder_instruction_requirements }}
+
+### {{ instruction_h3_faq }}
+
+{{ placeholder_instruction_faq }}
+
+{{ instruction_p_more }}

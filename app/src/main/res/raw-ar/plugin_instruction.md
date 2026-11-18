@@ -1,38 +1,54 @@
-يضيف مكون Pinyin4j الإضافي إلى AutoJs6 كتابة لاتينية خفيفة حرفا بحرف. تستطيع البرامج النصية إنتاج سلسلة Hanyu Pinyin منسقة, والاستعلام عن كل قراءات القاموس كمصفوفة مصطفة حسب نقاط Unicode في Hanyu أو Tongyong أو Wade-Giles أو MPS2 أو Yale أو Gwoyeu Romatzyh, وتحويل النغمات الرقمية إلى علامات.
+يوفر مكون Pinyin4j الإضافي لسكربتات AutoJs6 كتابة الأحرف الصينية بالحروف اللاتينية حرفا بحرف. عبر الوحدة العامة `pinyin4j` تحول السكربتات النص الصيني إلى سلاسل بينيين بتنسيق قابل للضبط, وتستعلم عن كل قراءات كل حرف في نظام Hanyu Pinyin ونظام Wade-Giles وغيرهما, وتحول أرقام النغمات إلى علامات نغمة.
 
-### البدء السريع
+### البدء
 
-التحويل الأساسي: يخرج افتراضيا بينيين بأحرف صغيرة دون نغمات, ويمكن تمرير الفاصل مباشرة كمعامل ثان:
+1. تأكد من تفعيل هذا المكون في مركز الإضافات في AutoJs6.
+2. شغّل `console.log(pinyin4j.of("拼音"))` في سكربت. ظهور `pinyin` في الإخراج يعني أن المكون جاهز للاستخدام. توجد أمثلة أخرى أدناه.
 
-```javascript
+### الاستخدام في السكربتات
+
+تعيد `pinyin4j.of` سلسلة بينيين, بأحرف صغيرة ودون نغمات افتراضيا, وتحول `pinyin4j.as` أرقام النغمات إلى علامات نغمة:
+
+```js
 console.log(pinyin4j.of("汉语拼音"));                             // "hanyupinyin"
 console.log(pinyin4j.of("汉语拼音", " "));                        // "han yu pin yin"
 console.log(pinyin4j.of("汉语拼音", { tone: "MARK", sep: " " })); // "hàn yǔ pīn yīn"
-console.log(JSON.stringify(pinyin4j.readings("重A𠀀")));             // [["zhong4","chong2"],["A"],["𠀀"]]
 console.log(pinyin4j.as("han4 yu3 pin1 yin1"));                   // "hàn yǔ pīn yīn"
 ```
 
-### الخيارات
+تعيد `pinyin4j.readings` كل قراءات كل حرف, ويبدل الخيار `system` نظام الكتابة بالحروف اللاتينية:
 
-تدعم `pinyin4j.of(text, options)` الخيارات التالية (بين القوسين أسماء المفاتيح المختصرة المتاحة):
-
-```text
-caseType (case): LOWERCASE, UPPERCASE
-toneType (tone): WITHOUT_TONE, WITH_TONE_NUMBER, WITH_TONE_MARK
-vCharType (v): WITH_V, WITH_U_AND_COLON, WITH_U_UNICODE
-separator (sep): any string
+```js
+console.log(JSON.stringify(pinyin4j.readings("重A")));                          // [["zhong4","chong2"],["A"]]
+console.log(JSON.stringify(pinyin4j.readings("间", { system: "WADE_GILES" }))); // [["chien1","chien4"]]
 ```
 
-القيم غير حساسة لحالة الأحرف وتقبل أسماء مختصرة, مثل `tone: "MARK"` / `"NUMBER"` / `"NO"`; وتمرير سلسلة كمعامل ثان يعامل على أنه الفاصل.
+في AutoJs6 6.8.1 أو أحدث يمكن للسكربتات أيضا استخدام أصناف Java في مكتبة Pinyin4j الأصلية مباشرة:
 
-### الفحص الذاتي السريع
-
-بعد تثبيت المكون وتفعيله, شغل هذا البرنامج النصي المكون من سطر واحد:
-
-```javascript
-console.log(pinyin4j.of("拼音"));
+```js
+let PinyinHelper = net.sourceforge.pinyin4j.PinyinHelper;
+console.log(PinyinHelper.toHanyuPinyinStringArray("汉".charCodeAt(0))[0]); // han4
 ```
 
-ظهور `pinyin` في الإخراج يعني أن المكون يعمل بشكل صحيح.
+- يحدد الخيار `tone` في `of` تنسيق النغمة: `WITHOUT_TONE` (الافتراضي) أو `WITH_TONE_NUMBER` أو `WITH_TONE_MARK`, ويمكن اختصارها إلى `NO` و `NUMBER` و `MARK`.
+- يحدد الخيار `case` حالة الأحرف, و `v` طريقة كتابة ü, و `sep` الفاصل بين المقاطع; وتعد السلسلة الممررة وسيطا ثانيا فاصلا.
+- يقبل الخيار `system` في `readings` القيم `HANYU` (الافتراضي) و `TONGYONG` و `WADE_GILES` و `YALE` وغيرها.
+- في Node.js حمّل الوحدة عبر `require('autojs6:pinyin4j')`, وفي Bun استخدم `host.pinyin4j`. الدوال نفسها وكلها تعيد Promise.
 
-لمزيد من تفاصيل الاستخدام وشرح الخيارات, راجع [وثائق AutoJs6 Pinyin4j](https://docs.autojs6.com/#/pinyin4j) و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).
+### المتطلبات
+
+- Android 7.0 أو أحدث, و AutoJs6 6.8.0 أو أحدث.
+- يتطلب استخدام أصناف Java في `net.sourceforge.pinyin4j` مباشرة AutoJs6 6.8.1 أو أحدث.
+- يجري التحويل على الجهاز دون اتصال, ولا يحتاج إلى شبكة أو أذونات إضافية.
+
+### الأسئلة الشائعة
+
+**سبب رمي استثناء عند استدعاء `pinyin4j`**
+
+يرمي الاستدعاء استثناء عندما لا يجد AutoJs6 مكون Pinyin4j صالحا للاستخدام, وغالبا يكون هذا المكون معطلا في مركز الإضافات أو يكون إصداره غير متوافق مع AutoJs6. فعّل هذا المكون أو حدّثه في مركز الإضافات ثم أعد تشغيل السكربت.
+
+**الفرق بين هذا المكون ومكون Pinyin**
+
+المكونان مستقلان ويمكن تثبيتهما معا. يوفر هذا المكون الوحدة `pinyin4j` ويعيد سلاسل البينيين ويدعم عدة أنظمة للكتابة بالحروف اللاتينية, بينما يوفر مكون Pinyin الوحدة `pinyin` ويعيد القراءات المرشحة لكل حرف ويدعم تقسيم الكلمات ووضعي الألقاب وأسماء الأماكن.
+
+راجع [وثائق AutoJs6 > Pinyin4j](https://docs.autojs6.com/#/pinyin4j) لجميع الدوال والخيارات, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j) لمعلومات أخرى.

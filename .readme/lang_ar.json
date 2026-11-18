@@ -153,6 +153,38 @@
   "text_link_pinyin_plugin": "المكون الشقيق Pinyin",
   "text_link_pinyin4j_official": "مشروع pinyin4j",
   "text_link_pinyin4j_maven": "إحداثيات Maven لمكتبة pinyin4j",
-  "p_instruction_options": "القيم غير حساسة لحالة الأحرف وتقبل أسماء مختصرة, مثل `tone: \"MARK\"` / `\"NUMBER\"` / `\"NO\"`; وتمرير سلسلة كمعامل ثان يعامل على أنه الفاصل.",
-  "p_instruction_docs": "لمزيد من تفاصيل الاستخدام وشرح الخيارات, راجع [وثائق AutoJs6 Pinyin4j]({{ docs_pinyin4j_url }}) و [صفحة المشروع]({{ repo_url }})."
+  "instruction_p_what": "يوفر مكون Pinyin4j الإضافي لسكربتات AutoJs6 كتابة الأحرف الصينية بالحروف اللاتينية حرفا بحرف. عبر الوحدة العامة `pinyin4j` تحول السكربتات النص الصيني إلى سلاسل بينيين بتنسيق قابل للضبط, وتستعلم عن كل قراءات كل حرف في نظام Hanyu Pinyin ونظام Wade-Giles وغيرهما, وتحول أرقام النغمات إلى علامات نغمة.",
+  "instruction_h3_start": "البدء",
+  "instruction_start_steps": [
+    "تأكد من تفعيل هذا المكون في مركز الإضافات في AutoJs6.",
+    "شغّل `console.log(pinyin4j.of(\"拼音\"))` في سكربت. ظهور `pinyin` في الإخراج يعني أن المكون جاهز للاستخدام. توجد أمثلة أخرى أدناه."
+  ],
+  "instruction_h3_script": "الاستخدام في السكربتات",
+  "instruction_p_script": "تعيد `pinyin4j.of` سلسلة بينيين, بأحرف صغيرة ودون نغمات افتراضيا, وتحول `pinyin4j.as` أرقام النغمات إلى علامات نغمة:",
+  "instruction_p_script_readings": "تعيد `pinyin4j.readings` كل قراءات كل حرف, ويبدل الخيار `system` نظام الكتابة بالحروف اللاتينية:",
+  "instruction_p_script_java": "في AutoJs6 6.8.1 أو أحدث يمكن للسكربتات أيضا استخدام أصناف Java في مكتبة Pinyin4j الأصلية مباشرة:",
+  "instruction_script_notes": [
+    "يحدد الخيار `tone` في `of` تنسيق النغمة: `WITHOUT_TONE` (الافتراضي) أو `WITH_TONE_NUMBER` أو `WITH_TONE_MARK`, ويمكن اختصارها إلى `NO` و `NUMBER` و `MARK`.",
+    "يحدد الخيار `case` حالة الأحرف, و `v` طريقة كتابة ü, و `sep` الفاصل بين المقاطع; وتعد السلسلة الممررة وسيطا ثانيا فاصلا.",
+    "يقبل الخيار `system` في `readings` القيم `HANYU` (الافتراضي) و `TONGYONG` و `WADE_GILES` و `YALE` وغيرها.",
+    "في Node.js حمّل الوحدة عبر `require('autojs6:pinyin4j')`, وفي Bun استخدم `host.pinyin4j`. الدوال نفسها وكلها تعيد Promise."
+  ],
+  "instruction_h3_requirements": "المتطلبات",
+  "instruction_requirements": [
+    "Android {{ min_android_version }} أو أحدث, و AutoJs6 6.8.0 أو أحدث.",
+    "يتطلب استخدام أصناف Java في `net.sourceforge.pinyin4j` مباشرة AutoJs6 6.8.1 أو أحدث.",
+    "يجري التحويل على الجهاز دون اتصال, ولا يحتاج إلى شبكة أو أذونات إضافية."
+  ],
+  "instruction_h3_faq": "الأسئلة الشائعة",
+  "instruction_faq": [
+    {
+      "q": "سبب رمي استثناء عند استدعاء `pinyin4j`",
+      "a": "يرمي الاستدعاء استثناء عندما لا يجد AutoJs6 مكون Pinyin4j صالحا للاستخدام, وغالبا يكون هذا المكون معطلا في مركز الإضافات أو يكون إصداره غير متوافق مع AutoJs6. فعّل هذا المكون أو حدّثه في مركز الإضافات ثم أعد تشغيل السكربت."
+    },
+    {
+      "q": "الفرق بين هذا المكون ومكون Pinyin",
+      "a": "المكونان مستقلان ويمكن تثبيتهما معا. يوفر هذا المكون الوحدة `pinyin4j` ويعيد سلاسل البينيين ويدعم عدة أنظمة للكتابة بالحروف اللاتينية, بينما يوفر مكون Pinyin الوحدة `pinyin` ويعيد القراءات المرشحة لكل حرف ويدعم تقسيم الكلمات ووضعي الألقاب وأسماء الأماكن."
+    }
+  ],
+  "instruction_p_more": "راجع [وثائق AutoJs6 > Pinyin4j]({{ docs_pinyin4j_url }}) لجميع الدوال والخيارات, و [صفحة المشروع]({{ repo_url }}) لمعلومات أخرى."
 }
