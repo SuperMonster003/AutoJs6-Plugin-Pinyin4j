@@ -283,6 +283,13 @@ ROADMAP.md registra la evidencia por hitos. M3 se completó en v1.3.0: límites 
 
 ******
 
+#### v1.4.2
+
+_2026/12/03_
+
+- `Mejora` Se reescribieron las instrucciones del Centro de plugins en cuatro partes: primeros pasos, uso en scripts, requisitos y preguntas frecuentes
+- `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 #### v1.4.1
 
 _2026/11/18_
@@ -294,14 +301,6 @@ _2026/11/18_
 _2026/11/03_
 
 - `Función` Los scripts pueden volver a usar directamente las clases Java del paquete net.sourceforge.pinyin4j (como net.sourceforge.pinyin4j.PinyinHelper), con la misma escritura que antes de AutoJs6 6.8.0 (requiere AutoJs6 6.8.1 o posterior)
-
-#### v1.3.2
-
-_2026/10/05_
-
-- `Corrección` Advertencias de lectura de SDK XML v4 con AGP 9.1 y comprobaciones de alineación nativa de APK activadas por error al ensamblar pruebas unitarias JVM, mediante los plugins de compilación compartidos 1.8.3
-- `Mejora` compileSdk y targetSdk suben a 37 (Android 17); el comportamiento del plugin no depende del nuevo objetivo
-- `Mejora` Los iconos de información de la aplicación de Android comparten las imágenes y los fondos claros y oscuros de Icon Studio, conservando las imágenes transparentes del centro de plugins y las opciones del lanzador
 
 ##### Para más historial de versiones
 
@@ -329,7 +328,7 @@ Compilar un APK release (un único paquete universal; se firma automáticamente 
 
 Para crear un archivo de publicación verificado, ejecute `py .python/prepare_release.py`. El script comprueba los documentos generados, compila y verifica el APK universal firmado, valida los metadatos de versión, calcula CRC32 y SHA-256, y escribe atómicamente el APK, `SHA256SUMS.txt` y el archivo inglés `RELEASE_NOTES.md` en `app/releases/v<versión>`.
 
-Los parámetros de compilación están centralizados en `version.properties`: SDK mínimo 24 (Android 7.0), SDK objetivo 37, versión actual 1.4.1.
+Los parámetros de compilación están centralizados en `version.properties`: SDK mínimo 24 (Android 7.0), SDK objetivo 37, versión actual 1.4.2.
 
 ******
 

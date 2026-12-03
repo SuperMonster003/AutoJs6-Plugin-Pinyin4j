@@ -283,6 +283,13 @@ ROADMAP.md tracks evidence by milestone. M3 is complete in v1.3.0: Unicode and t
 
 ******
 
+#### v1.4.2
+
+_2026/12/03_
+
+- `Improvement` Rewrote the instructions shown in Plugin Center in four parts: getting started, using it in scripts, requirements and FAQ
+- `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
+
 #### v1.4.1
 
 _2026/11/18_
@@ -294,14 +301,6 @@ _2026/11/18_
 _2026/11/03_
 
 - `Feature` Scripts can use the Java classes of the package net.sourceforge.pinyin4j directly again (such as net.sourceforge.pinyin4j.PinyinHelper), written as before AutoJs6 6.8.0 (requires AutoJs6 6.8.1 or later)
-
-#### v1.3.2
-
-_2026/10/05_
-
-- `Fix` SDK XML v4 parsing warnings with AGP 9.1 and APK native alignment checks incorrectly triggered by JVM unit-test assembly tasks, using shared build plugins 1.8.3
-- `Improvement` Raise compileSdk and targetSdk to 37 (Android 17); the plugin's behavior does not depend on the new target
-- `Improvement` Android App info icons share Icon Studio artwork and light/dark backgrounds while preserving transparent Plugin Center artwork and existing launcher choices
 
 ##### For more release history, refer to
 
@@ -329,7 +328,7 @@ Build a release APK (single universal package; signed automatically once signing
 
 For a verified release archive, run `py .python/prepare_release.py`. It checks generated docs, builds and verifies the signed universal APK, validates version metadata, calculates CRC32 and SHA-256, and atomically writes the APK, `SHA256SUMS.txt` and English `RELEASE_NOTES.md` under `app/releases/v<version>`.
 
-Build parameters are centralized in `version.properties`: minimum SDK 24 (Android 7.0), target SDK 37, current version 1.4.1.
+Build parameters are centralized in `version.properties`: minimum SDK 24 (Android 7.0), target SDK 37, current version 1.4.2.
 
 ******
 

@@ -283,6 +283,13 @@ ROADMAP.md 以证据清单记录里程碑. M3 已在 v1.3.0 完成: Unicode 与�
 
 ******
 
+#### v1.4.2
+
+_2026/12/03_
+
+- `优化` 插件中心中的使用说明重新编写, 分为开始使用, 在脚本中使用, 运行要求与常见问题四部分
+- `优化` 指向 autojs6.com 的链接改为 GitHub 上的地址 (该域名将于 2027 年 3 月到期)
+
 #### v1.4.1
 
 _2026/11/18_
@@ -294,14 +301,6 @@ _2026/11/18_
 _2026/11/03_
 
 - `新增` 脚本可再次直接使用 net.sourceforge.pinyin4j 包中的 Java 类 (如 net.sourceforge.pinyin4j.PinyinHelper), 写法与 AutoJs6 6.8.0 之前相同 (需要 AutoJs6 6.8.1 及以上)
-
-#### v1.3.2
-
-_2026/10/05_
-
-- `修复` AGP 9.1 构建时的 SDK XML v4 解析警告, 以及 JVM 单元测试误触发 APK 原生库对齐检查的问题 (共享构建插件 1.8.3)
-- `优化` compileSdk/targetSdk 升级至 37 (Android 17)
-- `优化` Android 系统应用信息图标与图标工作台共用图稿和亮暗底色, 保留插件中心透明图稿及现有启动器选项
 
 ##### 更多发行历史可参阅
 
@@ -329,7 +328,7 @@ _2026/10/05_
 
 生成已验证的发布归档可运行 `py .python/prepare_release.py`. 脚本会检查生成文档, 构建并验证签名 universal APK, 校验版本元数据, 计算 CRC32 与 SHA-256, 并将 APK, `SHA256SUMS.txt` 及英文 `RELEASE_NOTES.md` 原子写入 `app/releases/v<版本号>`.
 
-构建参数集中于 `version.properties`: 最低 SDK 24 (Android 7.0), 目标 SDK 37, 当前版本 1.4.1.
+构建参数集中于 `version.properties`: 最低 SDK 24 (Android 7.0), 目标 SDK 37, 当前版本 1.4.2.
 
 ******
 
