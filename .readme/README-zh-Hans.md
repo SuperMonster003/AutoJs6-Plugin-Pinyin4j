@@ -366,7 +366,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 Pinyin4j 文档: https://docs.autojs6.com/#/pinyin4j
+- AutoJs6 Pinyin4j 文档: https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j
 - AutoJs6 项目: https://github.com/SuperMonster003/AutoJs6
 - 姊妹插件 Pinyin: https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin
 - pinyin4j 项目: https://github.com/belerweb/pinyin4j

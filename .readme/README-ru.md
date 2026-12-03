@@ -366,7 +366,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- Документация AutoJs6 Pinyin4j: https://docs.autojs6.com/#/pinyin4j
+- Документация AutoJs6 Pinyin4j: https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j
 - Проект AutoJs6: https://github.com/SuperMonster003/AutoJs6
 - Родственный плагин Pinyin: https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin
 - Проект pinyin4j: https://github.com/belerweb/pinyin4j

@@ -51,4 +51,4 @@ AutoJs6 找不到可用的 Pinyin4j 外掛時呼叫會拋出例外, 通常是本
 
 兩者相互獨立, 可以同時安裝. 本外掛提供 `pinyin4j` 模組, 回傳拼音字串並支援多種羅馬化系統; Pinyin 外掛提供 `pinyin` 模組, 回傳逐字的候選讀音, 支援分詞與姓氏, 地名模式.
 
-完整的方法與選項見 [AutoJs6 文件 > Pinyin4j](https://docs.autojs6.com/#/pinyin4j), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).
+完整的方法與選項見 [AutoJs6 文件 > Pinyin4j](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).

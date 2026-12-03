@@ -51,4 +51,4 @@ console.log(PinyinHelper.toHanyuPinyinStringArray("汉".charCodeAt(0))[0]); // h
 
 Плагины независимы и могут быть установлены одновременно. Этот плагин предоставляет модуль `pinyin4j`, возвращает строки пиньиня и поддерживает несколько систем романизации; плагин Pinyin предоставляет модуль `pinyin`, возвращает варианты чтения для каждого иероглифа и поддерживает сегментацию, режимы фамилий и топонимов.
 
-Все методы и параметры описаны в [документации AutoJs6 > Pinyin4j](https://docs.autojs6.com/#/pinyin4j), другие сведения см. на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).
+Все методы и параметры описаны в [документации AutoJs6 > Pinyin4j](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j), другие сведения см. на [странице проекта](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).

@@ -51,4 +51,4 @@ A call throws when AutoJs6 cannot find a usable Pinyin4j plugin, usually because
 
 The two plugins are independent and can be installed together. This plugin provides the `pinyin4j` module, returns Pinyin strings and supports several romanization systems; the Pinyin plugin provides the `pinyin` module, returns candidate readings per character and supports word segmentation and surname and place-name modes.
 
-See [AutoJs6 documentation > Pinyin4j](https://docs.autojs6.com/#/pinyin4j) for all methods and options, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j) for other information.
+See [AutoJs6 documentation > Pinyin4j](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j) for all methods and options, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j) for other information.

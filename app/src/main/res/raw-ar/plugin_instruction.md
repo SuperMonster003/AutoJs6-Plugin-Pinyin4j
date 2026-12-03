@@ -51,4 +51,4 @@ console.log(PinyinHelper.toHanyuPinyinStringArray("汉".charCodeAt(0))[0]); // h
 
 المكونان مستقلان ويمكن تثبيتهما معا. يوفر هذا المكون الوحدة `pinyin4j` ويعيد سلاسل البينيين ويدعم عدة أنظمة للكتابة بالحروف اللاتينية, بينما يوفر مكون Pinyin الوحدة `pinyin` ويعيد القراءات المرشحة لكل حرف ويدعم تقسيم الكلمات ووضعي الألقاب وأسماء الأماكن.
 
-راجع [وثائق AutoJs6 > Pinyin4j](https://docs.autojs6.com/#/pinyin4j) لجميع الدوال والخيارات, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j) لمعلومات أخرى.
+راجع [وثائق AutoJs6 > Pinyin4j](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j) لجميع الدوال والخيارات, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j) لمعلومات أخرى.

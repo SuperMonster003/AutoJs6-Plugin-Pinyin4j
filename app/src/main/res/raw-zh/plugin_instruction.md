@@ -51,4 +51,4 @@ AutoJs6 找不到可用的 Pinyin4j 插件时调用会抛出异常, 通常是本
 
 两者相互独立, 可以同时安装. 本插件提供 `pinyin4j` 模块, 返回拼音字符串并支持多种罗马化体系; Pinyin 插件提供 `pinyin` 模块, 返回逐字的候选读音, 支持分词与姓氏, 地名模式.
 
-完整的方法与选项见 [AutoJs6 文档 > Pinyin4j](https://docs.autojs6.com/#/pinyin4j), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).
+完整的方法与选项见 [AutoJs6 文档 > Pinyin4j](https://supermonster003.github.io/AutoJs6-Documentation/#/pinyin4j), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-Pinyin4j).
