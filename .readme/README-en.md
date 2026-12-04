@@ -285,7 +285,7 @@ ROADMAP.md tracks evidence by milestone. M3 is complete in v1.3.0: Unicode and t
 
 #### v1.4.2
 
-_2026/12/03_
+_2026/12/05_
 
 - `Improvement` Rewrote the instructions shown in Plugin Center in four parts: getting started, using it in scripts, requirements and FAQ
 - `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)

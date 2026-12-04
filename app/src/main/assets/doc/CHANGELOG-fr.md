@@ -6,7 +6,7 @@
 
 # v1.4.2
 
-###### 2026/12/03
+###### 2026/12/05
 
 * `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en quatre parties: prise en main, utilisation dans les scripts, prérequis et questions fréquentes
 * `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
